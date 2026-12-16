@@ -1,0 +1,17 @@
+{
+  "name": "luanyi-blast-rebuild-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Baileys bridge for Luanyi Blast Rebuild",
+  "main": "baileys_service.js",
+  "scripts": {
+    "start": "node baileys_service.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.1",
+    "pino": "^9.6.0"
+  }
+}
